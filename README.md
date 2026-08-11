@@ -229,9 +229,7 @@ python fix_title.py
 ## 👨‍💻 Author & Contact
 
 * **Developer:** Imon Mahmud
-* **Phone / WhatsApp:** [+8801739319407](tel:+8801739319407)
 * **GitHub Profile:** [@eng-imonmahmud](https://github.com/eng-imonmahmud)
-* **Repository:** [Fimon-AI-Article-Updater-WordPress-Publisher](https://github.com/eng-imonmahmud/Fimon-AI-Article-Updater-WordPress-Publisher.git)
 
 ---
 
